@@ -1,0 +1,72 @@
+# -------------------------------------------------------------------------
+# 1. Project-Specific Files & Folders
+# -------------------------------------------------------------------------
+
+# Byte-compiled / optimized / dynamically loaded files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Created by setuptools
+*.egg
+.egg-info/
+dist/
+build/
+wheels/
+*.whl
+
+# Virtual environment folders
+.venv/
+venv/
+env/
+# You should add your specific virtual environment folder name if it's different.
+
+# -------------------------------------------------------------------------
+# 2. Operating System Files
+# -------------------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+# Logs and lock files
+*.log
+*.lock
+
+# -------------------------------------------------------------------------
+# 3. Package and Dependency Files
+# -------------------------------------------------------------------------
+
+# pip
+pip-log.txt
+pip-delete-this-file.txt
+
+# Conda environment file lock/cache
+conda-meta/
+.conda/
+
+# -------------------------------------------------------------------------
+# 4. Jupyter, IDE, and Editor Files
+# -------------------------------------------------------------------------
+
+# Jupyter Notebook Files
+# Ignore hidden files created by Jupyter (checkpoint versions)
+.ipynb_checkpoints
+# Ignore SQLite files used for notebooks
+*.sqlite
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+# Spyder
+.spyderproject
+.spyderworkspace
+
+# Other common temporary files
+*.swp
+*.*.swp
